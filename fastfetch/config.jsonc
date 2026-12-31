@@ -1,0 +1,70 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  // Raw logo with its own gray shading (top bright -> bottom soft), so no theme colour can leak in
+  "logo": {
+    "type": "file-raw",
+    "source": "~/.config/fastfetch/art.txt",
+    "position": "left",
+    "padding": { "top": 3, "left": 2, "bottom": 1 },
+    
+      },
+
+  "display": {
+    "separator": ": ",
+    "color": { "keys": "38;5;245", "output": "38;5;253", "separator": "38;5;240" },
+    // monochrome percentages (no green/yellow/red)
+    "percent": {
+      "color": { "green": "38;5;253", "yellow": "38;5;250", "red": "38;5;255" }
+    }
+  },
+
+  "modules": [
+    // ---- top border (same width as the bottom one) ----
+    {
+      "type": "custom",
+      "format": "\u001b[38;5;255m╭──────\u001b[38;5;251m──────\u001b[38;5;247m──────\u001b[38;5;244m──────\u001b[38;5;242m──────\u001b[38;5;240m──────\u001b[0m"
+    },
+
+    // ---- name header ----
+    {
+      "type": "custom",
+      "format": "\u001b[38;5;255m│\u001b[0m  \u001b[1;38;5;255mnull\u001b[0;38;5;240m@\u001b[1;38;5;248mNull\u001b[0m"
+    },
+
+    // ---- divider ----
+    {
+      "type": "custom",
+      "format": "\u001b[38;5;253m├──────\u001b[38;5;249m──────\u001b[38;5;245m──────\u001b[38;5;242m──────\u001b[38;5;240m──────\u001b[38;5;238m──────\u001b[0m"
+    },
+
+    // ---- data: rail stays light all the way down so the box never seems to end early ----
+    { "type": "os",       "key": "\u001b[38;5;252m│\u001b[0m  OS       " },
+    { "type": "shell",    "key": "\u001b[38;5;251m│\u001b[0m  Shell    " },
+    { "type": "wm",       "key": "\u001b[38;5;250m│\u001b[0m  WM       " },
+    { "type": "terminal", "key": "\u001b[38;5;249m│\u001b[0m  Terminal " },
+    { "type": "cpu",      "key": "\u001b[38;5;248m│\u001b[0m  CPU      " },
+    { "type": "gpu",      "key": "\u001b[38;5;247m│\u001b[0m  GPU      " },
+    { "type": "memory",   "key": "\u001b[38;5;246m│\u001b[0m  Memory   " },
+   {
+  "type": "wifi",
+  "key": "\u001b[38;5;245m│\u001b[0m  WiFi     ",
+  "format": "{ssid:-20}{?band} ({band}GHz){?}"
+},
+
+
+    {
+  "type": "media",
+  "key": "\u001b[38;5;245m│\u001b[0m  Media    ",
+  "format": "{artist:-15} - {combined:-25}"
+},
+
+
+
+    // ---- bottom border: same length and fade as the top ----
+    {
+      "type": "custom",
+      "format": "\u001b[38;5;245m╰──────\u001b[38;5;244m──────\u001b[38;5;243m──────\u001b[38;5;242m──────\u001b[38;5;241m──────\u001b[38;5;240m──────\u001b[0m"
+    }
+  ]
+}
