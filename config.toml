@@ -1,0 +1,213 @@
+[bar.default]
+background_opacity = 0.5099999886006117
+center = [ "clock", "cat" ]
+end = [ "screenshot", "tray", "media", "network", "bluetooth", "volume", "brightness", "session" ]
+margin_ends = "5%"
+start = [ "workspaces", "cpu", "ram", "menubar" ]
+
+[control_center]
+hidden_tabs = [ "media", "monitor", "power", "weather", "screen-time" ]
+show_avatar_border = false
+show_shortcut_labels = false
+sidebar = "full"
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
+
+    [[control_center.shortcuts]]
+    type = "nightlight"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+    [[control_center.shortcuts]]
+    type = "notification"
+
+    [[control_center.shortcuts]]
+    type = "power_profile"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000001" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 336.0
+    box_width = 704.0
+    cx = 960.0
+    cy = 188.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        background = false
+        background_color = "surface"
+        background_opacity = 0.8
+        background_padding = 10
+        background_radius = 12
+        center_text = true
+        circle = true
+        clock_style = "digital"
+        color = "primary"
+        font_family = ""
+        format = "{:%H:%M}"
+        shadow = true
+        show_seconds = true
+        timezone = ""
+
+[dock]
+auto_hide_reveal_delay_ms = 0
+background_opacity = 0.6999999843537807
+concave_edge_corners = false
+enabled = true
+icon_size = 54
+launcher_position = "end"
+layer = "overlay"
+magnification_scale = 1.1000000014901161
+pinned = [ "com.discordapp.Discord", "kitty", "zen-twilight", "com.microsoft.VSCode", "org.gnome.Nautilus" ]
+reserve_space = false
+show_dots = true
+smart_auto_hide = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@FALLBACK" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "FALLBACK"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugin_settings."amancode22/global-menu"]
+fallback_menus = false
+
+[plugin_settings."noctalia/wallpaper_depth"]
+manager_open_near_click = true
+threshold = 0
+
+[plugins]
+enabled = [ "noctalia/wallpaper_depth", "dotnetrob/cat", "rsmendes/wallpaper-brightness" ]
+
+[theme]
+community_palette = "Kitten"
+pure_black_dark = true
+source = "community"
+wallpaper_scheme = "muted"
+
+    [theme.templates]
+    builtin_ids = [ "hyprland" ]
+
+[wallpaper.default]
+path = "/home/null/Pictures/wallhaven-7jojrv.png"
+
+[wallpaper.last]
+path = "/home/null/Pictures/wallhaven-7jojrv.png"
+
+[wallpaper.monitors.FALLBACK]
+path = "/home/null/Pictures/wallhaven-7jojrv.png"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "/home/null/Pictures/wallhaven-7jojrv.png"
+
+[widget.cat]
+cat_size = 41
+run_threshold = 50
+type = "dotnetrob/cat:cat"
+walk_threshold = 10
+
+[widget.clock]
+anchor = true
+font_family = "URW Gothic"
+font_scale = 1.65
+font_weight = 600
+show_glyph = false
+
+[widget.cpu]
+visualization = "none"
+
+[widget.media]
+album_art_only = true
+circular_album_art = true
+hide_when_no_media = true
+rotate_album_art = true
+
+[widget.menubar]
+type = "amancode22/global-menu:menubar"
+
+[widget.network]
+show_label = false
+
+[widget.ram]
+visualization = "none"
+
+[widget.workspaces]
+show_labels = false
